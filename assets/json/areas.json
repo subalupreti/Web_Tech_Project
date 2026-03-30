@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Thamel",
+        "latitude": 27.7154,
+        "longitude": 85.3123,
+        "description": "Popular tourist area with many rooms available"
+    },
+    {
+        "name": "Patan",
+        "latitude": 27.6644,
+        "longitude": 85.3188,
+        "description": "Cultural hub with affordable apartments"
+    },
+    {
+        "name": "Bhaktapur",
+        "latitude": 27.6710,
+        "longitude": 85.4298,
+        "description": "Historical city with budget rooms"
+    },
+    {
+        "name": "Baneshwor",
+        "latitude": 27.6933,
+        "longitude": 85.3433,
+        "description": "Central location with modern apartments"
+    },
+    {
+        "name": "Koteshwor",
+        "latitude": 27.6847,
+        "longitude": 85.3536,
+        "description": "Affordable rooms near ring road"
+    },
+    {
+        "name": "Kalanki",
+        "latitude": 27.6952,
+        "longitude": 85.2830,
+        "description": "Budget friendly rooms and houses"
+    },
+    {
+        "name": "Lazimpat",
+        "latitude": 27.7225,
+        "longitude": 85.3192,
+        "description": "Premium apartments near embassy area"
+    },
+    {
+        "name": "Balaju",
+        "latitude": 27.7340,
+        "longitude": 85.2990,
+        "description": "Industrial area with affordable rooms"
+    },
+    {
+        "name": "Kirtipur",
+        "latitude": 27.6784,
+        "longitude": 85.2793,
+        "description": "Student friendly rooms near TU"
+    },
+    {
+        "name": "Budhanilkantha",
+        "latitude": 27.7717,
+        "longitude": 85.3617,
+        "description": "Peaceful area with spacious houses"
+    }
+]
